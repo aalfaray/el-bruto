@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.piskelapp.com)",
+      "WebFetch(domain:opengameart.org)",
+      "WebFetch(domain:itch.io)",
+      "Bash(node --check index.js)",
+      "Bash(node --check routes/auth.js)",
+      "Bash(node --check routes/brutos.js)",
+      "Bash(node --check routes/combat.js)",
+      "Bash(node --check middleware/auth.js)",
+      "Bash(node --check middleware/session.js)",
+      "Bash(node -e \"import\\('googleapis'\\).then\\(m => console.log\\(Object.keys\\(m\\)\\)\\).catch\\(e => console.log\\(e.message\\)\\)\")",
+      "Bash(node -e \"import\\('googleapis'\\).then\\(m => console.log\\(typeof m.Auth, Object.keys\\(m.Auth || {}\\)\\)\\).catch\\(e => console.log\\(e.message\\)\\)\")",
+      "Bash(node -e \"console.log\\('test'\\)\")",
+      "Skill(update-config)",
+      "Bash(mongod --version)",
+      "Bash(net start *)",
+      "Bash(sc query *)",
+      "Bash(docker --version)",
+      "Bash(docker run *)",
+      "Bash(timeout 5 pnpm server)",
+      "Bash(pkill -f \"node server/index.js\")",
+      "Bash(netstat -ano)",
+      "Bash(tasklist)",
+      "Bash(taskkill /PID 4292 /F)",
+      "Bash(node *)",
+      "Bash(findstr node *)",
+      "Bash(taskkill /PID 24596 /F)",
+      "Bash(taskkill /PID 27344 /F)",
+      "Bash(taskkill /PID 14140 /F)",
+      "Bash(taskkill /PID 15804 /F)",
+      "Bash(taskkill /PID 14968 /F)",
+      "Bash(findstr LISTEN)",
+      "Bash(wmic process *)",
+      "Bash(taskkill //PID 4292 //F)",
+      "Bash(powershell *)",
+      "Bash(gh --version)",
+      "Bash(git init *)"
+    ]
+  }
+}

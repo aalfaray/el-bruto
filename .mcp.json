@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mongodb": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-mongodb", "mongodb://localhost:27017/el_bruto"]
+    }
+  }
+}

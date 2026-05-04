@@ -1,0 +1,29 @@
+{
+  "name": "bruto",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "server": "node server/index.js",
+    "client": "cd client && pnpm dev",
+    "dev": "node server/index.js & cd client && pnpm dev",
+    "build": "cd client && pnpm build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.19.0",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-mongo": "6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "googleapis": "^171.4.0",
+    "mongodb": "7.2.0",
+    "uuid": "^14.0.0"
+  }
+}
